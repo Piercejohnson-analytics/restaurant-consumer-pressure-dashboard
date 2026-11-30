@@ -4,8 +4,8 @@
 
 A self-refreshing Power BI dashboard that tracks 8 Federal Reserve economic indicators and turns them into a read on restaurant demand. One click of **Refresh** pulls the newest data straight from FRED. There is no manual downloading or copy-pasting.
 
-![Overview page](images/overview.png)
-![Interest Rates & Jobs page](images/rates-jobs.png)
+![Overview page](Overview.png)
+![Interest Rates & Jobs page](Rates.png)
 
 ---
 
